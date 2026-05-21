@@ -1,1 +1,55 @@
 /* Start coding here */
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    width: 100%;
+    height: 100%;
+    background-color: lightgrey;
+    font-family: Georgia, serif;
+  }
+  
+  /* Single container */
+  .container {
+    width: calc(100% - 32px);
+    height: calc(100vh - 32px);
+
+    margin: 16px;                 /* lightgrey spacing */
+    padding: 16px;                /* dark red spacing */
+    border: 16px solid black;      /* outer black border */
+    background-color: khaki ;  /* content khaki area */
+  
+    /* Creates the dark red layer inside */
+    box-shadow: inset 0 0 0 24px crimson;
+  
+    /* Inner khaki section */
+    position: relative;
+    min-height: 360px;
+  }
+  
+  /* Khaki content area */
+  /*
+  .container::before {
+    content: "";
+    position: absolute;
+    top: 48px;
+    left: 48px;
+    right: 48px;
+    bottom: 48px;
+    background-color: khaki;
+    z-index: -1;
+  }
+*/
+  
+  /* Title styling */
+  h1 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 72px;
+    font-weight: bold;
+  }
