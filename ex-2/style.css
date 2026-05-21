@@ -1,16 +1,18 @@
 /* Start coding here */
+
 body {
-  margin: 5px;
+  margin: 10px;
+  background-color: lightgray;
 }
 
 html,
 body {
   height: 100%;
-  /* background-color: lightgray; */
 }
 
 div {
   background-color: khaki;
+  padding-bottom: 24px;
   text-align: center;
   width: 100%;
   min-height: 100%;
