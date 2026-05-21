@@ -1,1 +1,93 @@
 /* Start coding here */
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Header */
+.header {
+    background-color: #9bb0c3;
+    padding: 20px;
+}
+
+.header h1 {
+    color: #1f3b4d;
+    font-size: 28px;
+}
+
+/* Main Container */
+.container {
+    padding: 25px;
+}
+
+/* Blog Card */
+.blog-card {
+    width: 350px;
+    border: 2px solid #5a7a90;
+    background-color: #eef2f4;
+    padding: 12px;
+    margin-bottom: 30px;
+}
+
+/* Blog Title */
+.blog-card h2 {
+    font-size: 20px;
+    color: #2f4f63;
+    margin-bottom: 12px;
+}
+
+/* Image Placeholder */
+.image-placeholder {
+    width: 100%;
+    height: 170px;
+    border: 2px solid #b5b5b5;
+    background-color: #ffffff;
+    position: relative;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+/* Cross Lines */
+.image-placeholder::before,
+.image-placeholder::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background-color: #b5b5b5;
+    top: 50%;
+    left: 0;
+}
+
+.image-placeholder::before {
+    transform: rotate(15deg);
+}
+
+.image-placeholder::after {
+    transform: rotate(-15deg);
+}
+
+/* Image Text */
+.image-placeholder span {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: #888;
+    font-size: 14px;
+}
+
+/* Paragraph */
+.blog-card p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #555;
+}
